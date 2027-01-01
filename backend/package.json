@@ -21,8 +21,8 @@
   "devDependencies": {
     "@sanity/eslint-config-studio": "^7.0.0",
     "@types/react": "^19.3.4",
-    "eslint": "^9.39.1",
-    "typescript": "^5.9.3"
+    "eslint": "^10.17.0",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": "24"
